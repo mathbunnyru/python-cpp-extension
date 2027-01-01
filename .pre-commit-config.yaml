@@ -21,21 +21,21 @@ repos:
 
   # Automatically sort python imports
   - repo: https://github.com/pycqa/isort
-    rev: eb62da318ea543b82340f3d0a52bc0509c7e626e # frozen: 10.0.0b3
+    rev: 322d268172060c5b55918ab64638a7a4e33914e4 # frozen: 10.0.0b4
     hooks:
       - id: isort
         args: [--profile, black]
 
   # Autoformat: Python code
   - repo: https://github.com/psf/black
-    rev: 258e7dbf348bc23cb70b8cdf693481c04634ebcc # frozen: 26.10.1
+    rev: d90b523343f036139c25bec90a5f3cc13945b33f # frozen: 26.12.0
     hooks:
       - id: black
         args: [--target-version=py39]
 
   # Check python code static typing
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: ad26ebfa797fcb9b8f83275937c1c1d6e126719c # frozen: v2.4.1
+    rev: 43728187883193f21b390f1d150b9e4c032f167a # frozen: v2.5.0
     hooks:
       - id: mypy
         args: [--config, ./mypy.ini]
@@ -51,7 +51,7 @@ repos:
 
   # Autoformat: YAML, JSON, Markdown, etc.
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: c035d5c3fc2ce295b961030061d09de67d9203dc # frozen: v3.10.1
+    rev: 95bfc3e4fe1aaeb838617a6f0c949684b2b84e91 # frozen: v3.10.3
     hooks:
       - id: prettier
 
